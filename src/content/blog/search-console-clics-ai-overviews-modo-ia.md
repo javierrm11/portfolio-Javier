@@ -90,3 +90,5 @@ Si quieres empezar por lo básico, comprueba gratis la velocidad y el SEO de tu 
 - Tu total de visitas no cambia: es un filtro sobre clics que ya contabas.
 - Usa los datos para ver qué páginas cita Google y copiar lo que funciona en las demás.
 - Contenido propio y útil, no trucos: es lo que Google dice que tiene en cuenta.
+
+*Foto de portada: [Panelxf](https://commons.wikimedia.org/wiki/File:Laptop_Google_Search.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), recortada.*

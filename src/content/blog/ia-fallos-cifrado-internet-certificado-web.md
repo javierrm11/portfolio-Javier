@@ -75,3 +75,5 @@ Esta noticia confirma una tendencia que ya conté con [GPT-6 Cyber y los fallos 
 Para una empresa pequeña, la conclusión práctica es aburrida y útil: menos sistemas olvidados, actualizaciones al día y alguien que sepa qué tienes instalado. Si además usas herramientas de IA con datos de clientes, revisa también [lo que puede filtrarse por lo que escribes en ellas](/blog/ia-filtra-prompts-proveedores-dragos-empresas/).
 
 Si tu web la hice yo o quieres que me encargue de ella, el [mantenimiento de la web profesional](/servicios/diseno-web-cordoba/) incluye las actualizaciones y una revisión mensual, por 19 € al mes. Y si no, escribe a quien te la lleve con las preguntas de arriba.
+
+*Foto de portada: [Yuri Samoilov](https://commons.wikimedia.org/wiki/File:Open_lock_on_laptop_(49919519837).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.*
