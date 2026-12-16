@@ -112,4 +112,4 @@ Y si además quieres que te citen los resúmenes de IA de Google o ChatGPT, lo e
 - Cuando acabe, espera una semana y compara en Search Console con la semana del 3 al 9 de noviembre.
 - Si has bajado mucho, revisa si tu contenido aporta algo propio. Si apenas sales en Google, empieza por lo básico.
 
-*Foto de portada: [Panelxf](https://commons.wikimedia.org/wiki/File:Laptop_Google_Search.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), recortada.*
+*Foto de portada: [Lalmch (Pixabay)](https://commons.wikimedia.org/wiki/File:Analytics_2016-02-26_at_10.19.24_AM.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), recortada.*
