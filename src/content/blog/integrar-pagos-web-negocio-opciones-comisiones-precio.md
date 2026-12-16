@@ -106,3 +106,5 @@ Las comisiones de arriba las cobra la pasarela, no yo. Lo mío es dejarlo funcio
 | App con usuarios, pagos y suscripciones ([apps a medida](/servicios/apps-a-medida/)) | Desde 1.490 € | 4–8 semanas |
 
 El presupuesto es cerrado antes de empezar y las cuentas de la pasarela y del banco quedan a tu nombre: el dinero llega directo a ti. Si tu web actual no permite integrar pagos, te lo digo y vemos si compensa una nueva. Para saber de qué partes, puedes pasarla antes por el [analizador web gratuito](/analizador-web/). Y si estás valorando el coste de una web completa, aquí tienes [cuánto cuesta una página web para una empresa pequeña](/blog/cuanto-cuesta-pagina-web-empresa-pequena-2026/).
+
+*Foto de portada: [Hloom Templates](https://commons.wikimedia.org/wiki/File:Paying_with_a_Credit_Card_(28886645201).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.*
