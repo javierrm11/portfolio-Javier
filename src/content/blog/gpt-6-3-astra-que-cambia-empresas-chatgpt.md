@@ -73,3 +73,5 @@ Para un chatbot que responde con la información de tu empresa, lo que marca la 
 - **Si tienes un chatbot con la API de OpenAI:** fija el modelo y no lo cambies hasta probar coste y respuestas.
 
 Si tu [chatbot](/servicios/chatbot-ia/) o tu [agente de WhatsApp](/servicios/agente-ia-whatsapp/) lo hice yo, elijo el modelo por coste y calidad para tu caso, y no lo cambio sin probarlo antes. Si lo tienes con otra persona, pregúntale qué modelo usa y qué pasa cuando sale uno nuevo.
+
+*Foto de portada: [Jernej Furman](https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_(52917381683).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.*
