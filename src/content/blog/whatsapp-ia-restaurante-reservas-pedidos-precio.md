@@ -114,3 +114,5 @@ Estos son mis precios actuales:
 Los mensajes de Meta y el uso de la IA van aparte, como en cualquier proveedor. Antes de empezar te doy un presupuesto cerrado y por escrito, y el código y el número quedan a tu nombre.
 
 Si estás comparando con una herramienta de suscripción, te sirven las cuentas de [Zapier, Make o n8n](/blog/n8n-make-zapier-empresa-pequena-2026/) y las de [cambiar suscripciones por una herramienta a medida](/blog/sustituir-saas-por-herramienta-a-medida/).
+
+*Foto de portada: [Artem Beliaikin](https://commons.wikimedia.org/wiki/File:Woman_taking_photo_of_bread_and_wine_on_her_smartphone_in_restaurant._(31299887987).jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), recortada.*
