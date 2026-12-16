@@ -104,3 +104,5 @@ Y pide que el presupuesto diga por escrito:
 Compensa cuando la app te ahorra horas cada semana, te deja cobrar por algo que hoy no puedes vender o sustituye suscripciones que suman más que su mantenimiento. Haz la cuenta a dos o tres años: desarrollo más cuota mensual frente a lo que pagas o pierdes hoy.
 
 No compensa si el problema se arregla con una herramienta que ya existe por unos euros al mes. En ese caso, lo honesto es decírtelo y conectarla bien con lo que ya tienes.
+
+*Foto de portada: [Santeri Viinamäki](https://commons.wikimedia.org/wiki/File:Smartphone_with_navigation_map_app.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada.*
