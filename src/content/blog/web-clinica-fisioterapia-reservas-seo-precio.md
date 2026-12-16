@@ -119,3 +119,5 @@ Estos son mis precios actuales:
 El dominio y el alojamiento van aparte y quedan a tu nombre. Una clínica con muchos tratamientos necesita más páginas que una web de presentación básica, así que te doy el precio cerrado por escrito antes de empezar.
 
 Para comparar con otras ofertas, te sirve la lista de preguntas de [cuánto cuesta una página web para una empresa pequeña](/blog/cuanto-cuesta-pagina-web-empresa-pequena-2026/).
+
+*Foto de portada: [Shixart1985](https://commons.wikimedia.org/wiki/File:Physiotherapist_making_the_massage_of_tense_calf.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.*
