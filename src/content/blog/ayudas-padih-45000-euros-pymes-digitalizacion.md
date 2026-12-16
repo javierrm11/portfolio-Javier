@@ -91,3 +91,5 @@ Y si antes de nada quieres saber cómo está tu web, el [analizador web](/analiz
 - Son para sociedades. Los autónomos persona física quedan fuera.
 - Pagan servicios de los centros EDIH, sobre todo asesoramiento, formación y pruebas.
 - Mientras tanto, revisa si puedes pedirla, define un problema concreto y habla con un EDIH de tu sector.
+
+*Foto de portada: [Shixart1985](https://commons.wikimedia.org/wiki/File:Middle-aged_businesswoman_typing_on_laptop_at_home_office.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.*
